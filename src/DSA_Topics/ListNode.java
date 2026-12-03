@@ -19,7 +19,13 @@ public class ListNode {
 		l3.next = l4;
 		l4.next = null;
 		
-		
+		ListNode ptr = l1;
+		while(ptr != null) {
+			
+		}
+		System.out.println(ptr.val+" ->");
+        ptr = ptr.next;		
     }
-    
+
+
 }
